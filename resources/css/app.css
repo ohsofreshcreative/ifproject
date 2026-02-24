@@ -8,46 +8,45 @@
 /* Twoje “źródłowe” zmienne RGB */
 :root {
   /* base */
-  --body: 42 63 80; /* #2A3F50 */
+  --text-body: 101 89 75; /* #2A3F50 */
 
-  /* primary scale (zielony ze screena) */
-  --primary: 29 63 52; /* #1D3F34 */
-  --p-hover: 24 53 43; /* #18352B */
-  --p-50: 210 217 214; /* #D2D9D6 */
-  --p-100: 211 245 234; /* #D3F5EA */
-  --p-200: 198 232 221; /* #C6E8DD */
-  --p-300: 179 224 209; /* #B3E0D1 */
-  --p-400: 133 200 178; /* #85C8B2 */
-  --p-500: 68 147 122; /* #44937A */
-  --p-600: 24 53 43; /* #18352B */
-  --p-700: 19 42 35; /* #132A23 */
-  --p-800: 15 32 26; /* #0F201A */
-  --p-900: 10 21 17; /* #0A1511 */
-  --p-dark: 6 13 10; /* #060D0A */
-  --action: rgb(17, 125, 90); /* #117D5A */
+ /* primary scale (beż ze screena) */
+--primary: 202 178 150; /* #CAB296 */
+--p-hover: 168 148 125; /* #A8947D */
+--p-50: 244 240 234; /* #F4F0EA */
+--p-100: 237 229 220; /* #EDE5DC */
+--p-200: 229 217 203; /* #E5D9CB */
+--p-300: 220 204 185; /* #DCCCB9 */
+--p-400: 211 191 168; /* #D3BFA8 */
+--p-500: 202 178 150; /* #CAB296 */
+--p-600: 168 148 125; /* #A8947D */
+--p-700: 135 119 100; /* #877764 */
+--p-800: 101 89 75; /* #65594B */
+--p-900: 67 59 50; /* #433B32 */
+--p-dark: 40 36 30; /* #28241E */
 
 
-  /* secondary scale (pomarańcz/brąz ze screena) */
-  --secondary: 222 133 93; /* #DE855D */
-  --s-hover: 185 111 78; /* #B96F4E */
-  --s-100: 248 231 223; /* #F8E7DF */
-  --s-200: 244 214 201; /* #F4D6C9 */
-  --s-300: 239 194 174; /* #EFC2AE */
-  --s-400: 233 174 147; /* #E9AE93 */
-  --s-500: 228 153 120; /* #E49978 */
-  --s-600: 185 111 78; /* #B96F4E */
-  --s-700: 148 89 62; /* #94593E */
-  --s-800: 111 67 47; /* #6F432F */
-  --s-900: 74 44 31; /* #4A2C1F */
-  --s-dark: 44 27 19; /* #2C1B13 */
+/* secondary scale (brąz ze screena) */
+--secondary: 129 100 72; /* #816448 */
+--s-hover: 108 83 60; /* #6C533C */
+--s-100: 230 224 218; /* #E6E0DA */
+--s-200: 213 203 194; /* #D5CBC2 */
+--s-300: 192 178 164; /* #C0B2A4 */
+--s-400: 171 152 133; /* #AB9885 */
+--s-500: 150 126 103; /* #967E67 */
+--s-600: 108 83 60; /* #6C533C */
+--s-700: 86 67 48; /* #564330 */
+--s-800: 65 50 36; /* #413224 */
+--s-900: 43 33 24; /* #2B2118 */
+--s-dark: 26 20 14; /* #1A140E */
 
   /* neutrals / fixed backgrounds */
   --gray: #2a3f50;
   --bg: #FFF9F2;
   --bg-light: #F7EEE5;
   --bg-lighter: #E9F8F3;
-  --bg-brand: #002704;
-  --bg-dark: #071622;
+  --bg-brand: #816448;
+  --bg-dark: #2B2118;
 }
 
 @theme {
@@ -98,9 +97,9 @@
   --color-secondary-lighter: var(--color-secondary-100);
 
   --color-muted: var(--color-secondary-500);
-  --gradient: linear-gradient(90deg, #132A23 0%, #0D3F2F 100%);
-  --gradient-light: linear-gradient(-90deg, #0E3A2D 0%, #0A533D 100%);
-  --gradient-s: linear-gradient(-90deg, #DE855D 0%, #D37A51 100%);
+  --gradient: linear-gradient(90deg, #2B2118 0%, #2B2118 100%);
+  --gradient-light: linear-gradient(-90deg, #2B2118 0%, #2B2118 100%);
+  --gradient-s: linear-gradient(-90deg, #2B2118 0%, #2B2118 100%);
 
 }
 

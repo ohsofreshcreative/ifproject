@@ -16,17 +16,19 @@ use App\Walkers\MegaMenuWalker;
 			@endif
 		</a>
 		@if (has_nav_menu('primary_navigation'))
-<nav class="ml-4 nav-primary" aria-label="{{ wp_get_nav_menu_name('primary_navigation') }}">
-    {!! wp_nav_menu([
-        'theme_location' => 'primary_navigation',
-        'menu_class' => 'nav flex gap-x-2 md:gap-x-3 lg:gap-x-6 text-sm font-medium items-center',
-        'container' => false,
-        'echo' => false,
-    'walker' => new \App\Walkers\MegaMenuWalker(),
-    ]) !!}
-</nav>
-		@endif
-		<a class="__menu-btn bg-primary !text-white font-normal text-sm rounded-full whitespace-nowrap py-2 px-2 lg:px-4 ml-2" href="/kontakt">Skontaktuj się z nami</a>
+		<div class="flex items-center gap-x-6">
+			<nav class="ml-4 nav-primary" aria-label="{{ wp_get_nav_menu_name('primary_navigation') }}">
+				{!! wp_nav_menu([
+				'theme_location' => 'primary_navigation',
+				'menu_class' => 'nav flex gap-x-2 md:gap-x-3 lg:gap-x-6 text-sm font-medium items-center',
+				'container' => false,
+				'echo' => false,
+				'walker' => new \App\Walkers\MegaMenuWalker(),
+				]) !!}
+			</nav>
+			@endif
+			<a class="__menu-btn bg-secondary !text-white font-normal text-sm rounded-full whitespace-nowrap py-2 px-2 lg:px-4 ml-2" href="#kontakt">Kontakt</a>
+		</div>
 	</div>
 
 	<!-- Mobile Header Bar -->
@@ -81,7 +83,8 @@ use App\Walkers\MegaMenuWalker;
 			</div>
 
 			@if (has_nav_menu('primary_navigation'))
-			<nav class="flex flex-col space-y-1 mt-20">
+		            <nav @click="mobileOpen = false" class="flex flex-col space-y-1 mt-20">
+
 				{!! wp_nav_menu([
 				'theme_location' => 'primary_navigation',
 				'menu_class' => 'nav-mobile flex flex-col space-y-2',
@@ -93,8 +96,8 @@ use App\Walkers\MegaMenuWalker;
 			@endif
 
 			<div class="mt-8">
-				<a href="/kontakt" class="block w-full white-btn">
-				Skontaktuj się z nami
+				<a href="#kontakt" class="block w-full white-btn">
+					Kontakt
 				</a>
 			</div>
 		</div>

@@ -90,15 +90,15 @@ html,
 body {
 	overflow-x: clip;
 	background-color: var(--bg);
-	color: (--text-body);
+	color: #65594B;
 }
 
 /*--- !ROOT ---*/
 
 :root {
-	--header: 'DM Serif Display', serif;
-	--txt: 'Now', sans-serif;
-	--btns-font: 'Now', sans-serif;
+	--header: "Comfortaa", sans-serif;
+	--txt: "Comfortaa", sans-serif;
+	--btns-font: "Comfortaa", sans-serif;
 
 	--smt: 104px;
 	--spt: 104px;
@@ -132,54 +132,6 @@ body {
 	--btns-padding: 16px 40px;
 
 	--footer-py: 156px 0;
-}
-
-@font-face {
-	font-family: 'Now';
-	src: url('../fonts/Now-Thin.otf') format('opentype');
-	font-weight: 100;
-	font-style: normal;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'Now';
-	src: url('../fonts/Now-Light.otf') format('opentype');
-	font-weight: 300;
-	font-style: normal;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'Now';
-	src: url('../fonts/Now-Regular.otf') format('opentype');
-	font-weight: 400;
-	font-style: normal;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'Now';
-	src: url('../fonts/Now-Medium.otf') format('opentype');
-	font-weight: 500;
-	font-style: normal;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'Now';
-	src: url('../fonts/Now-Bold.otf') format('opentype');
-	font-weight: 700;
-	font-style: normal;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'Now';
-	src: url('../fonts/Now-Black.otf') format('opentype');
-	font-weight: 900;
-	font-style: normal;
-	font-display: swap;
 }
 
 /*--- !CONTAINERS ---*/
@@ -398,7 +350,7 @@ body {
 }
 
 .section-dark {
-	background: var(--color-secondary);
+	background: var(--color-secondary-800);
 	padding: var(--smt) 0;
 
 	h1,
@@ -537,6 +489,7 @@ h6,
 .text-h6 {
 	font-family: var(--header);
 	font-weight: 400;
+	color:var(--color-secondary);
 }
 
 .big {
@@ -1011,7 +964,7 @@ h6,
 	z-index: 49;
 	transition: all 0.3s;
 	transition-delay: 0s;
-	box-shadow: 0 3px 5px rgba(27, 106, 23, 0.2) !important;
+	box-shadow: 0 3px 5px rgba(106, 78, 23, 0.2) !important;
 	border-radius: 200px;
 }
 
@@ -2081,7 +2034,7 @@ footer {
 
 	h1,
 	.text-h1 {
-		font-size: 42px !important;
+		font-size: 36px !important;
 		line-height: 3rem;
 	}
 

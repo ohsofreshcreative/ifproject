@@ -9,19 +9,19 @@ import path from 'path'
 
 export default defineConfig(({ command }) => ({
   server: {
-    host: 'odt.local',
-    port: 5981,
+    host: 'ifproject.local',
+    port: 6100,
     strictPort: true,
     cors: true,
     hmr: {
       protocol: 'ws',
-      host: 'odt.local',
-      port: 5981,
+      host: 'ifproject.local',
+      port: 6100,
     },
   },
 
   base: command === 'build'
-    ? '/wp-content/themes/odt/public/build/'
+    ? '/wp-content/themes/ifproject/public/build/'
     : '/build/',
 
   plugins: [

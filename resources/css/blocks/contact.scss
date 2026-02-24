@@ -1,4 +1,7 @@
 .b-contact {
+	label {
+		color:var(--color-primary);
+	}
   .__data {
     font-size: 16px;
   }
@@ -16,7 +19,7 @@
   }
 
   .__phone::before {
-    content: url('/wp-content/uploads/2026/01/phone-1.svg');
+    content: url('http://ifproject.local/wp-content/uploads/2026/02/phone.svg');
     margin-right: 16px;
     position: relative;
     top: 4px;
@@ -28,7 +31,7 @@
   }
 
   .__mail::before {
-    content: url('/wp-content/uploads/2026/01/mail-1.svg');
+    content: url('http://ifproject.local/wp-content/uploads/2026/02/mail.svg');
     margin-right: 16px;
     position: relative;
     top: 4px;

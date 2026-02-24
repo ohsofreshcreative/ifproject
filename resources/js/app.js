@@ -7,7 +7,7 @@ import Alpine from 'alpinejs';
 import.meta.glob(['../images/**', '../fonts/**']);
 
 // Twoje niestandardowe moduły JS
-import './menubar.js';
+/* import './menubar.js'; */
 import './footer-accordion.js';
 import './megamenu.js';
 
